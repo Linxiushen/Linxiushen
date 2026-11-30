@@ -22,6 +22,12 @@ I build decision tools that operators can evaluate on a laptop. These three Pyth
 
 [Run all nine workflows](https://github.com/Linxiushen/industry-ai-harnesses#run-all-nine-workflows) · [中文导览](https://github.com/Linxiushen/industry-ai-harnesses/blob/main/README.zh-CN.md)
 
+## Embodied AI evaluation
+
+[Explore Grasp Recovery Bench](https://linxiushen.github.io/grasp-recovery-bench/): an interactive, simulation-only study of missed grasps and object drops in Meta-World Sawyer. Four policies completed 1,200 paired-seed episodes across six conditions; the reports separate fault exposure, new grasp, and target arrival. A four-pixel camera shift also reveals a sharp robustness limit. No physical-robot or SO-101 result is claimed.
+
+[Source, models and reproduction](https://github.com/Linxiushen/grasp-recovery-bench) · [中文项目案例](https://github.com/Linxiushen/grasp-recovery-bench/blob/main/portfolio/CASE_STUDY.zh-CN.md)
+
 ## Selected merged contributions
 
 Each entry links to the upstream implementation, review and merge record. The case studies explain the problem, design choice, validation and limits.
