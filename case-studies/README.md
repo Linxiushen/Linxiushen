@@ -9,6 +9,8 @@ Independent open-source work by Linxiushen. Each article links to the merged PR,
 - [Tencent AI-Infra-Guard: Keep remediation text while emitting schema-valid SARIF.](sarif-compatibility.md) — [merged PR #680](https://github.com/Tencent/AI-Infra-Guard/pull/680), 2026-10-03.
 - [ByteDance FlowGram: Serialize moved-node parents from the authoritative document tree.](workflow-serialization.md) — [merged PR #1200](https://github.com/bytedance/flowgram.ai/pull/1200), 2026-09-29.
 
+- [Agent integration and data pipeline reliability](agent-integration-reliability.md) — four merged fixes covering client lifetime, configuration, tool arguments and active data iterators.
+
 ## Applied workflow example
 
 [Connecting design and office workflows through Codex](codex-business-workflows.md) — an anonymized delivered project overview, with client identity and unverified outcome figures withheld.
@@ -16,3 +18,5 @@ Independent open-source work by Linxiushen. Each article links to the merged PR,
 [Full contribution index](../contributions/README.md) · [Profile](../README.md)
 
 [Technical note: why remediation advice is not an executable SARIF fix](../engineering-notes/sarif-remediation.md).
+
+[Production case evidence worksheet](../templates/production-case-evidence.md)
