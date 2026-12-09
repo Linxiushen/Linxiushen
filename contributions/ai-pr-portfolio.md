@@ -1,6 +1,6 @@
 # AI 开源贡献精选
 
-**陈旭林（Linxiushen） · 独立 FDE 工程师**
+**陈旭林（Linxiushen） · AI 技术顾问**
 
 我在训练数据、模型评测和智能体运行时做过一系列上游修复。这里选出 **27 项有代表性的 PR**，其中 **17 项已合并，9 项开放，1 项为草稿**。截至 2026 年 12 月 9 日，GitHub 记录中我共有 **72 项已合并 PR，分布在 38 个外部仓库**。 [GitHub 个人主页](https://github.com/Linxiushen) · [完整合并贡献索引](README.md#merged-contribution-index)
 
