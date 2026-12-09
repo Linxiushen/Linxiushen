@@ -1,6 +1,6 @@
 # 陈旭林 · Linxiushen
 
-**独立 FDE 工程师，专注 AI 系统集成、智能体可靠性和训练数据基础设施。**
+**AI 技术顾问，专注 AI 系统集成、智能体可靠性和训练数据基础设施。**
 
 我帮助团队把 AI 工具接入现有系统，验证依赖失败时流程如何恢复，再把可运行的流程交给实际使用的人。远程以英文交付。
 
@@ -10,7 +10,7 @@
 
 ## AI 开源贡献
 
-我在 **38 个外部仓库有 72 条已合并 PR**，包括 **OpenAI、微软、腾讯、Hugging Face 和 IBM** 维护的项目。截至 2026 年 12 月 9 日，下表 9 个仓库的 GitHub 星标合计超过 **10 万**。 [合并贡献索引](contributions/README.md#merged-contribution-index)
+我在 **38 个外部仓库有 72 条已合并 PR**，包括 **OpenAI、微软、腾讯、Hugging Face 和 IBM** 维护的项目。截至 2026 年 12 月 9 日，下表 9 个仓库的 GitHub 星标合计超过 **10 万**。 [合并贡献索引](contributions/README.md#merged-contribution-index) · [AI 开源贡献精选](contributions/ai-pr-portfolio.md)
 
 | 上游项目 | 已合并的改动 | PR |
 | --- | --- | --- |

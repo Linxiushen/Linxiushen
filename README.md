@@ -1,6 +1,6 @@
 # Chen Xulin · Linxiushen
 
-**Independent Forward Deployed Engineer (FDE) working on AI integrations, agent reliability, and training data systems.**
+**AI Technology Consultant focused on AI integrations, agent reliability, and training data systems.**
 
 I help teams connect AI tools to the systems they already use, test how workflows handle failures, and hand over workflows their operators can run. I work remotely in English.
 
@@ -10,7 +10,7 @@ I help teams connect AI tools to the systems they already use, test how workflow
 
 ## Open-source AI contributions
 
-I have **72 merged PRs across 38 external repositories**, including projects maintained by **OpenAI, Microsoft, Tencent, Hugging Face, and IBM**. The nine repositories in the table below had **100,000+ combined GitHub stars** as of December 9, 2026, based on the sum of their repository star counts. [Merged contribution index](contributions/README.md#merged-contribution-index)
+I have **72 merged PRs across 38 external repositories**, including projects maintained by **OpenAI, Microsoft, Tencent, Hugging Face, and IBM**. The nine repositories in the table below had **100,000+ combined GitHub stars** as of December 9, 2026, based on the sum of their repository star counts. [Merged contribution index](contributions/README.md#merged-contribution-index) · [Selected AI pull requests (中文)](contributions/ai-pr-portfolio.md)
 
 | Upstream projects | What my merged fixes changed | Pull requests |
 | --- | --- | --- |
