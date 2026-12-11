@@ -1,5 +1,7 @@
 # Open-source contribution index
 
+[Hugging Face 全部贡献：19 个 PR、7 个项目（2026-12-11 核对）](huggingface-prs.md)
+
 Independent contributions by [Linxiushen](https://github.com/Linxiushen). This inventory was checked on December 1, 2026 using public GitHub records. The upstream PRs show each change, review and merge.
 
 ## Engineering case studies
